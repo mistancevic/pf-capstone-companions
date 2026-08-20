@@ -36,8 +36,10 @@ these may have been edited. Replace them from the original zip when convenient.
 Design still lacks `START_HERE.md`, `NORTHSTAR_HOME_EXAMPLE.md` and the setup
 guides — none of them needed to run the phase. Develop is the real gap, and the
 original zip is what fixes it.
-both. A link does not — a link means re-encoding the file through text, which is
-exactly what lost the files in the first place.
+
+Attach it to a chat message rather than linking it. A link means the file comes
+back as encoded text and has to be retyped, which is exactly what lost the files
+in the first place.
 
 ## Where each phase starts
 
