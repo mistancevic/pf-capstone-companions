@@ -10,7 +10,7 @@ them again.
 | Phase | Version | State |
 |---|---|---|
 | [`discovery-v0.2`](discovery-v0.2) | v0.2 | 7 of 8 files. `SYNTHETIC_DATA_STARTER.md` missing |
-| [`design-v0.2`](design-v0.2) | v0.2 | 4 of 8. `02_DESIGN.md` recovered as pasted text |
+| [`design-v0.2`](design-v0.2) | v0.2 | 5 of 8. `02_DESIGN.md` and `AGENTS.md` recovered as pasted text |
 | [`develop-v0.3`](develop-v0.3) | v0.3 | 11 files, provenance uncertain — see below |
 | [`deploy-v0.3`](deploy-v0.3) | v0.3 | complete, from the original zip |
 
