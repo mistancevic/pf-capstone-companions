@@ -10,7 +10,7 @@ them again.
 | Phase | Version | State |
 |---|---|---|
 | [`discovery-v0.2`](discovery-v0.2) | v0.2 | 7 of 8 files. `SYNTHETIC_DATA_STARTER.md` missing |
-| [`design-v0.2`](design-v0.2) | v0.2 | 5 of 8. `02_DESIGN.md` and `AGENTS.md` recovered as pasted text |
+| [`design-v0.2`](design-v0.2) | v0.2 | 6 of 8. Three files recovered as pasted text |
 | [`develop-v0.3`](develop-v0.3) | v0.3 | 11 files, provenance uncertain — see below |
 | [`deploy-v0.3`](deploy-v0.3) | v0.3 | complete, from the original zip |
 
@@ -33,7 +33,9 @@ these may have been edited. Replace them from the original zip when convenient.
 
 ## The gaps
 
-Attaching the original **Design** and **Develop** zips to a chat message fixes
+Design still lacks `START_HERE.md`, `NORTHSTAR_HOME_EXAMPLE.md` and the setup
+guides — none of them needed to run the phase. Develop is the real gap, and the
+original zip is what fixes it.
 both. A link does not — a link means re-encoding the file through text, which is
 exactly what lost the files in the first place.
 
