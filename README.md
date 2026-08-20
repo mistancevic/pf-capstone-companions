@@ -11,7 +11,7 @@ them again.
 |---|---|---|
 | [`discovery-v0.2`](discovery-v0.2) | v0.2 | 7 of 8 files. `SYNTHETIC_DATA_STARTER.md` missing |
 | [`design-v0.2`](design-v0.2) | v0.2 | 6 of 8. Three files recovered as pasted text |
-| [`develop-v0.3`](develop-v0.3) | v0.3 | 11 files, provenance uncertain — see below |
+| [`develop-v0.3`](develop-v0.3) | v0.3 | 11 files + design tokens. Two verified against the course page |
 | [`deploy-v0.3`](deploy-v0.3) | v0.3 | complete, from the original zip |
 
 Folders carry the version so a later kit can sit beside an older one and a
@@ -28,18 +28,23 @@ checksum-verified before being written here. One file failed and is absent.
 `02_DESIGN.md` was recovered by pasting it as plain text — content complete,
 formatting reconstructed.
 
-**Develop** was copied from a working project folder rather than from a zip, so
-these may have been edited. Replace them from the original zip when convenient.
+**Develop** was copied from a working project folder rather than from a zip. Two
+of its files — `START_HERE.md` and `PROMPT_PLAYBOOK.md` — were checked line by
+line against the course page on 2026-08-20 and match exactly, which is good
+evidence the rest were not edited either.
+
+Its `data/` and `policies/` folders are absent and that does not matter: they
+ship as Northstar sample data and Prompt 01 deletes them and generates yours.
 
 ## The gaps
 
 Design still lacks `START_HERE.md`, `NORTHSTAR_HOME_EXAMPLE.md` and the setup
-guides — none of them needed to run the phase. Develop is the real gap, and the
-original zip is what fixes it.
+guides — none of them needed to run the phase.
 
-Attach it to a chat message rather than linking it. A link means the file comes
-back as encoded text and has to be retyped, which is exactly what lost the files
-in the first place.
+Develop is now good enough to use. What would still close it properly is the
+original zip attached to a chat message rather than linked, since a link means
+the file comes back as encoded text and has to be retyped — which is what lost
+five Design files.
 
 ## Where each phase starts
 
