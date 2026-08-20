@@ -10,7 +10,7 @@ them again.
 | Phase | Version | State |
 |---|---|---|
 | [`discovery-v0.2`](discovery-v0.2) | v0.2 | 7 of 8 files. `SYNTHETIC_DATA_STARTER.md` missing |
-| [`design-v0.2`](design-v0.2) | v0.2 | **3 of 8 files** |
+| [`design-v0.2`](design-v0.2) | v0.2 | 4 of 8. `02_DESIGN.md` recovered as pasted text |
 | [`develop-v0.3`](develop-v0.3) | v0.3 | 11 files, provenance uncertain — see below |
 | [`deploy-v0.3`](deploy-v0.3) | v0.3 | complete, from the original zip |
 
@@ -24,7 +24,9 @@ project can say which it used.
 **Discovery** was recovered from Drive through a text channel and every file was
 checksum-verified before being written here. One file failed and is absent.
 
-**Design** lost five files the same way, twice, at the same point.
+**Design** lost five files the same way, three times, in three different places.
+`02_DESIGN.md` was recovered by pasting it as plain text — content complete,
+formatting reconstructed.
 
 **Develop** was copied from a working project folder rather than from a zip, so
 these may have been edited. Replace them from the original zip when convenient.
